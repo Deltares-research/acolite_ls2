@@ -1,0 +1,42 @@
+[project]
+name = "acolite-ls2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ruben.White", email = "rubenwhitenl@hotmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "gdal==3.12.2",
+    "fsspec>=2026.9.0",
+    "matplotlib>=3.11.2",
+    "netcdf4>=1.7.5.1.post1",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+]
+
+[tool.uv.sources]
+gdal = [
+    { index = "gdal-wheels", marker = "sys_platform == 'linux'" },
+    { index = "geospatial_wheels", marker = "sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "geospatial_wheels"
+url = "https://nathanjmcdougall.github.io/geospatial-wheels-index/"
+explicit = true
+
+[[tool.uv.index]]
+name = "gdal-wheels"
+url = "https://gitlab.com/api/v4/projects/61637378/packages/pypi/simple"
+explicit = true
+
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "acolite"
+module-root = ""
