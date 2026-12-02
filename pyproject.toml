@@ -1,11 +1,9 @@
 [project]
 name = "acolite-ls2"
-version = "0.1.0"
-description = "Add your description here"
+version = "2026.12.01"
+description = "ACOLITE combines the atmospheric correction algorithms for aquatic applications of Landsat and Sentinel-2 developed at RBINS."
 readme = "README.md"
-authors = [
-    { name = "Ruben.White", email = "rubenwhitenl@hotmail.com" }
-]
+authors = []
 requires-python = ">=3.12"
 dependencies = [
     "gdal==3.12.2",
